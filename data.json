@@ -1,7 +1,15 @@
 {
-  "updated": "2026-12-08T17:18:17.003Z",
+  "updated": "2026-12-09T19:31:29.858Z",
   "name": "Your Name",
   "films": [
+    {
+      "title": "White Christmas",
+      "year": "1954",
+      "rating": "4.0",
+      "image": "https://a.ltrbxd.com/resized/film-poster/4/3/9/4/9/43949-white-christmas-0-600-0-900-crop.jpg?v=ce1f7e6cb4",
+      "url": "https://letterboxd.com/ngwo/film/white-christmas/",
+      "date": "2026-12-08"
+    },
     {
       "title": "Lights Out",
       "year": "2016",
@@ -88,14 +96,6 @@
       "rating": "1.5",
       "image": "https://a.ltrbxd.com/resized/film-poster/3/7/1/8/4/2/371842-the-nun-0-600-0-900-crop.jpg?v=f5b4ea0e76",
       "url": "https://letterboxd.com/ngwo/film/the-nun-2018/",
-      "date": "2026-12-01"
-    },
-    {
-      "title": "The Conjuring",
-      "year": "2013",
-      "rating": "3.5",
-      "image": "https://a.ltrbxd.com/resized/film-poster/1/0/6/2/6/2/106262-the-conjuring-0-600-0-900-crop.jpg?v=8cbb976912",
-      "url": "https://letterboxd.com/ngwo/film/the-conjuring/",
       "date": "2026-12-01"
     }
   ],
