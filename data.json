@@ -1,7 +1,15 @@
 {
-  "updated": "2026-12-10T21:29:50.387Z",
+  "updated": "2026-12-11T22:31:28.338Z",
   "name": "Your Name",
   "films": [
+    {
+      "title": "Spider-Man: Into the Spider-Verse",
+      "year": "2018",
+      "rating": "5.0",
+      "image": "https://a.ltrbxd.com/resized/film-poster/2/5/1/9/4/3/251943-spider-man-into-the-spider-verse-0-600-0-900-crop.jpg?v=538fe0ada6",
+      "url": "https://letterboxd.com/ngwo/film/spider-man-into-the-spider-verse/",
+      "date": "2026-12-10"
+    },
     {
       "title": "White Christmas",
       "year": "1954",
@@ -88,14 +96,6 @@
       "rating": "3.0",
       "image": "https://a.ltrbxd.com/resized/film-poster/3/3/0/7/9/0/330790-annabelle-creation-0-600-0-900-crop.jpg?v=6ef299dffd",
       "url": "https://letterboxd.com/ngwo/film/annabelle-creation/",
-      "date": "2026-12-01"
-    },
-    {
-      "title": "The Nun",
-      "year": "2018",
-      "rating": "1.5",
-      "image": "https://a.ltrbxd.com/resized/film-poster/3/7/1/8/4/2/371842-the-nun-0-600-0-900-crop.jpg?v=f5b4ea0e76",
-      "url": "https://letterboxd.com/ngwo/film/the-nun-2018/",
       "date": "2026-12-01"
     }
   ],
