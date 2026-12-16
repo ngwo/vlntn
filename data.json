@@ -1,7 +1,15 @@
 {
-  "updated": "2026-12-14T23:40:15.609Z",
+  "updated": "2026-12-16T01:39:39.968Z",
   "name": "Your Name",
   "films": [
+    {
+      "title": "Resident Evil",
+      "year": "2026",
+      "rating": "4.5",
+      "image": "https://a.ltrbxd.com/resized/film-poster/1/3/0/2/7/1/7/1302717-untitled-resident-evil-reboot-0-600-0-900-crop.jpg?v=a688bf1bc7",
+      "url": "https://letterboxd.com/ngwo/film/resident-evil-2026/1/",
+      "date": "2026-12-14"
+    },
     {
       "title": "Spider-Man: Into the Spider-Verse",
       "year": "2018",
@@ -89,14 +97,6 @@
       "image": "https://a.ltrbxd.com/resized/sm/upload/h1/9m/2u/4k/annabelle-0-600-0-900-crop.jpg?v=b6e9f214e6",
       "url": "https://letterboxd.com/ngwo/film/annabelle/",
       "date": "2026-12-02"
-    },
-    {
-      "title": "Annabelle: Creation",
-      "year": "2017",
-      "rating": "3.0",
-      "image": "https://a.ltrbxd.com/resized/film-poster/3/3/0/7/9/0/330790-annabelle-creation-0-600-0-900-crop.jpg?v=6ef299dffd",
-      "url": "https://letterboxd.com/ngwo/film/annabelle-creation/",
-      "date": "2026-12-01"
     }
   ],
   "books": [
