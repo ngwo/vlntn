@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T16:23:01.160Z",
+  "updated": "2026-12-17T11:58:42.166Z",
   "name": "Your Name",
   "films": [
     {
@@ -81,22 +81,6 @@
       "image": "https://a.ltrbxd.com/resized/film-poster/2/2/6/2/9/6/226296-the-gallows-0-600-0-900-crop.jpg?v=98e8f5b25e",
       "url": "https://letterboxd.com/ngwo/film/the-gallows/",
       "date": "2026-12-06"
-    },
-    {
-      "title": "A Very Harold & Kumar Christmas",
-      "year": "2011",
-      "rating": "2.0",
-      "image": "https://a.ltrbxd.com/resized/sm/upload/dl/5h/qs/4t/omzIf33v1KoIe2pWU1dPPtE1rLd-0-600-0-900-crop.jpg?v=b64916d5ab",
-      "url": "https://letterboxd.com/ngwo/film/a-very-harold-kumar-christmas/",
-      "date": "2026-12-02"
-    },
-    {
-      "title": "Annabelle",
-      "year": "2014",
-      "rating": "2.0",
-      "image": "https://a.ltrbxd.com/resized/sm/upload/h1/9m/2u/4k/annabelle-0-600-0-900-crop.jpg?v=b6e9f214e6",
-      "url": "https://letterboxd.com/ngwo/film/annabelle/",
-      "date": "2026-12-02"
     }
   ],
   "books": [
