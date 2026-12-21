@@ -1,7 +1,15 @@
 {
-  "updated": "2026-12-20T11:16:40.742Z",
+  "updated": "2026-12-21T13:39:25.505Z",
   "name": "Your Name",
   "films": [
+    {
+      "title": "Avengers: Doomsday",
+      "year": "2026",
+      "rating": "3.5",
+      "image": "https://a.ltrbxd.com/resized/film-poster/9/0/3/8/8/9/903889-avengers-doomsday-0-600-0-900-crop.jpg?v=200498b411",
+      "url": "https://letterboxd.com/ngwo/film/avengers-doomsday/",
+      "date": "2026-12-20"
+    },
     {
       "title": "Resident Evil",
       "year": "2026",
@@ -72,14 +80,6 @@
       "rating": "3.5",
       "image": "https://a.ltrbxd.com/resized/film-poster/4/1/9/9/7/9/419979-terrified-0-600-0-900-crop.jpg?v=e1b6ccc6aa",
       "url": "https://letterboxd.com/ngwo/film/terrified-2017/",
-      "date": "2026-12-06"
-    },
-    {
-      "title": "The Gallows",
-      "year": "2015",
-      "rating": "2.5",
-      "image": "https://a.ltrbxd.com/resized/film-poster/2/2/6/2/9/6/226296-the-gallows-0-600-0-900-crop.jpg?v=98e8f5b25e",
-      "url": "https://letterboxd.com/ngwo/film/the-gallows/",
       "date": "2026-12-06"
     }
   ],
