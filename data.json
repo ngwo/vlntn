@@ -1,7 +1,15 @@
 {
-  "updated": "2026-12-23T12:46:49.023Z",
+  "updated": "2026-12-24T12:52:34.714Z",
   "name": "Your Name",
   "films": [
+    {
+      "title": "How the Grinch Stole Christmas!",
+      "year": "1966",
+      "rating": "5.0",
+      "image": "https://a.ltrbxd.com/resized/film-poster/4/3/9/4/0/43940-how-the-grinch-stole-christmas--0-600-0-900-crop.jpg?v=bc334657aa",
+      "url": "https://letterboxd.com/ngwo/film/how-the-grinch-stole-christmas/2/",
+      "date": "2026-12-23"
+    },
     {
       "title": "The Holdovers",
       "year": "2023",
@@ -72,14 +80,6 @@
       "rating": "2.5",
       "image": "https://a.ltrbxd.com/resized/film-poster/4/4/9/7/7/1/449771-happiest-season-0-600-0-900-crop.jpg?v=0d726c3471",
       "url": "https://letterboxd.com/ngwo/film/happiest-season/",
-      "date": "2026-12-06"
-    },
-    {
-      "title": "Ebenezer",
-      "year": "2026",
-      "rating": "4.0",
-      "image": "https://a.ltrbxd.com/resized/film-poster/1/4/4/0/0/5/2/1440052-ebenezer-2026-0-600-0-900-crop.jpg?v=f9a47d0baf",
-      "url": "https://letterboxd.com/ngwo/film/ebenezer-2026/",
       "date": "2026-12-06"
     }
   ],
