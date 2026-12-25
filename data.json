@@ -1,7 +1,23 @@
 {
-  "updated": "2026-12-24T12:52:34.714Z",
+  "updated": "2026-12-25T12:43:42.708Z",
   "name": "Your Name",
   "films": [
+    {
+      "title": "The Muppet Christmas Carol",
+      "year": "1992",
+      "rating": "5.0",
+      "image": "https://a.ltrbxd.com/resized/film-poster/4/6/2/3/1/46231-the-muppet-christmas-carol-0-600-0-900-crop.jpg?v=f16d842c57",
+      "url": "https://letterboxd.com/ngwo/film/the-muppet-christmas-carol/1/",
+      "date": "2026-12-24"
+    },
+    {
+      "title": "The Night Before",
+      "year": "2015",
+      "rating": "2.5",
+      "image": "https://a.ltrbxd.com/resized/film-poster/2/2/3/3/9/8/223398-the-night-before-0-600-0-900-crop.jpg?v=08d4aafe92",
+      "url": "https://letterboxd.com/ngwo/film/the-night-before-2015/",
+      "date": "2026-12-24"
+    },
     {
       "title": "How the Grinch Stole Christmas!",
       "year": "1966",
@@ -65,22 +81,6 @@
       "image": "https://a.ltrbxd.com/resized/film-poster/9/2/6/5/5/5/926555-portrait-of-god-0-600-0-900-crop.jpg?v=3219dba74a",
       "url": "https://letterboxd.com/ngwo/film/portrait-of-god-2022/",
       "date": "2026-12-07"
-    },
-    {
-      "title": "Other Side of the Box",
-      "year": "2018",
-      "rating": "3.5",
-      "image": "https://a.ltrbxd.com/resized/film-poster/5/2/3/3/4/3/523343-other-side-of-the-box-0-600-0-900-crop.jpg?v=775e3a7f1f",
-      "url": "https://letterboxd.com/ngwo/film/other-side-of-the-box/",
-      "date": "2026-12-07"
-    },
-    {
-      "title": "Happiest Season",
-      "year": "2020",
-      "rating": "2.5",
-      "image": "https://a.ltrbxd.com/resized/film-poster/4/4/9/7/7/1/449771-happiest-season-0-600-0-900-crop.jpg?v=0d726c3471",
-      "url": "https://letterboxd.com/ngwo/film/happiest-season/",
-      "date": "2026-12-06"
     }
   ],
   "books": [
