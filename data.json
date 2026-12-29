@@ -1,7 +1,15 @@
 {
-  "updated": "2026-12-28T14:56:42.568Z",
+  "updated": "2026-12-29T14:04:30.478Z",
   "name": "Your Name",
   "films": [
+    {
+      "title": "The Debut",
+      "year": "2026",
+      "rating": "4.5",
+      "image": "https://a.ltrbxd.com/resized/film-poster/1/2/7/5/4/9/7/1275497-the-debut-2026-0-600-0-900-crop.jpg?v=76be53a57f",
+      "url": "https://letterboxd.com/ngwo/film/the-debut-2026/",
+      "date": "2026-12-28"
+    },
     {
       "title": "Werwulf",
       "year": "2026",
@@ -73,14 +81,6 @@
       "image": "https://a.ltrbxd.com/resized/film-poster/4/3/9/4/9/43949-white-christmas-0-600-0-900-crop.jpg?v=ce1f7e6cb4",
       "url": "https://letterboxd.com/ngwo/film/white-christmas/",
       "date": "2026-12-08"
-    },
-    {
-      "title": "Lights Out",
-      "year": "2016",
-      "rating": "2.0",
-      "image": "https://a.ltrbxd.com/resized/film-poster/2/7/6/2/6/7/276267-lights-out-0-600-0-900-crop.jpg?v=849bf121d1",
-      "url": "https://letterboxd.com/ngwo/film/lights-out-2016/",
-      "date": "2026-12-07"
     }
   ],
   "books": [
